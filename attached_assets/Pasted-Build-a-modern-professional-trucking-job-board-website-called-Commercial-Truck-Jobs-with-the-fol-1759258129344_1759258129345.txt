@@ -1,0 +1,118 @@
+Build a modern, professional trucking job board website called "Commercial Truck Jobs" 
+with the following specifications:
+
+TECH STACK:
+- Single-page React application using create-react-app or Vite
+- Tailwind CSS for styling (modern, clean design)
+- React Router for navigation
+- No backend initially - use mock data stored in JSON files
+- Mobile-responsive design
+
+PAGES NEEDED:
+1. Homepage
+2. Job Listings Page
+3. Single Job Detail Page
+4. Post a Job Page (simple form)
+5. About/Contact Page
+6. 3-5 SEO blog article pages (template structure)
+
+HOMEPAGE REQUIREMENTS:
+- Hero section with search bar (location + job type dropdown)
+- Value proposition headline: "Find Your Next CDL Driving Career"
+- Featured jobs section (display 6-8 job cards)
+- Quick stats (e.g., "500+ Active Jobs", "200+ Trucking Companies")
+- Call-to-action for employers: "Post a Job"
+- Footer with links
+
+JOB LISTINGS PAGE:
+- Grid/list view of job cards
+- Each card shows: Job title, Company name, Location, Pay range, Job type (Local/OTR/Regional)
+- Filters sidebar: Location (dropdown), Job Type, Pay Range
+- Search bar at top
+- Pagination (show 20 jobs per page)
+- Clean, scannable design
+
+SINGLE JOB PAGE:
+- Full job details: title, company, location, description, requirements, pay, benefits
+- "Apply Now" button (opens email to: jobs@commercialtruckjobs.com)
+- "Back to Jobs" link
+- Related jobs section at bottom
+
+POST A JOB PAGE:
+- Simple form with fields:
+  * Company Name
+  * Job Title
+  * Location (City, State)
+  * Job Type (dropdown: Local, Regional, OTR, Owner Operator)
+  * Pay Range
+  * Job Description (textarea)
+  * Requirements (textarea)
+  * Contact Email
+  * Submit button
+- On submit: Show success message "Thanks! We'll contact you at [email] within 24 hours"
+- Form submits to EmailJS or similar (or just console.log for now)
+
+BLOG ARTICLE TEMPLATE:
+- Clean article layout with:
+  * Hero image placeholder
+  * Article title (H1)
+  * Published date
+  * Table of contents (auto-generated from H2s)
+  * Article body with proper heading hierarchy
+  * Related articles section
+  * Call-to-action: "Browse CDL Jobs"
+
+Create 3 sample articles with these titles:
+1. "How to Get Your CDL License: Complete Guide for 2025"
+2. "Truck Driver Salary Guide: What to Expect by State"
+3. "Local vs OTR Trucking: Which Career Path is Right for You?"
+
+DESIGN SPECIFICATIONS:
+- Color scheme: Professional blues/grays (think: #2563eb blue, #1e293b dark, #f8fafc light)
+- Modern, clean UI - inspiration: Stripe, Linear, or modern SaaS sites
+- Plenty of white space
+- Smooth transitions and hover effects
+- Professional sans-serif fonts (Inter or similar)
+- Rounded corners on cards (rounded-lg)
+- Subtle shadows on interactive elements
+- Mobile-first responsive design
+
+SEO OPTIMIZATION REQUIREMENTS:
+- Proper HTML semantic structure (header, nav, main, article, footer)
+- Each page has unique meta title and description
+- H1 tag only once per page
+- Logical heading hierarchy (H1 → H2 → H3)
+- Alt text on all images
+- Clean URLs (/jobs/truck-driver-atlanta not /job?id=123)
+- Fast loading (optimize images, minimal dependencies)
+- Add React Helmet for dynamic meta tags
+- Include structured data (JSON-LD) for job postings
+- Sitemap.xml and robots.txt files
+
+MOCK DATA:
+- Create 30 sample job listings in a JSON file with realistic data:
+  * Mix of local, regional, and OTR positions
+  * Various companies (fictional names)
+  * Different locations across US
+  * Pay ranges from $50k-$90k
+  * Realistic job descriptions
+
+ADDITIONAL FEATURES:
+- Sticky navigation bar
+- Smooth scroll behavior
+- Loading states for job listings
+- 404 page for invalid routes
+- Contact form on About page
+- Social proof section: "Trusted by 200+ trucking companies"
+
+DELIVERABLES:
+- Complete React application ready to deploy
+- All components properly organized in /components folder
+- Mock data in /data folder
+- README with setup instructions
+- Deployment-ready (can host on Vercel/Netlify)
+
+BUILD THIS AS A MODERN, PROFESSIONAL SITE THAT LOOKS LIKE A LEGITIMATE 
+BUSINESS - NOT A TEMPLATE OR HOBBY PROJECT. Users should immediately trust it.
+
+Create this as a React artifact that I can download and deploy.
