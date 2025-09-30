@@ -3,10 +3,12 @@ import Navigation from '@/components/Navigation';
 import Hero from '@/components/Hero';
 import Stats from '@/components/Stats';
 import FeaturedJobs from '@/components/FeaturedJobs';
+import BlogCard from '@/components/BlogCard';
 import Footer from '@/components/Footer';
 import { Button } from '@/components/ui/button';
 import { Link } from 'wouter';
 import { Briefcase, TrendingUp, Shield } from 'lucide-react';
+import { blogArticles } from '@shared/mockData';
 
 export default function HomePage() {
   return (
@@ -67,6 +69,23 @@ export default function HomePage() {
           </section>
 
           <section className="py-16">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div className="text-center mb-12">
+                <h2 className="text-4xl font-bold mb-4">Latest Resources</h2>
+                <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+                  Expert advice and industry insights to help advance your trucking career.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                {blogArticles.map((article) => (
+                  <BlogCard key={article.id} article={article} />
+                ))}
+              </div>
+            </div>
+          </section>
+
+          <section className="py-16 bg-muted/30">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
               <h2 className="text-4xl font-bold mb-4">For Employers</h2>
               <p className="text-xl text-muted-foreground mb-8">

@@ -164,7 +164,7 @@ export default function BlogArticlePage() {
     );
   }
 
-  const content = articleContent[article.id];
+  const content = articleContent[article.slug];
   const relatedArticles = blogArticles.filter(a => a.id !== article.id);
   const imageSrc = imageMap[article.image] || cdlImage;
 
