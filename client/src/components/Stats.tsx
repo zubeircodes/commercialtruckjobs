@@ -1,4 +1,4 @@
-import { Briefcase, Building2, DollarSign, TrendingUp } from 'lucide-react';
+import { Briefcase, Building2, MapPin, TrendingUp } from 'lucide-react';
 
 export default function Stats() {
   const stats = [
@@ -13,9 +13,9 @@ export default function Stats() {
       label: 'Trucking Companies',
     },
     {
-      icon: DollarSign,
-      value: '$72k',
-      label: 'Average Salary',
+      icon: MapPin,
+      value: '48',
+      label: 'States with Jobs',
     },
     {
       icon: TrendingUp,

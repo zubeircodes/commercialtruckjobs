@@ -1,7 +1,6 @@
 import { Label } from '@/components/ui/label';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import { Slider } from '@/components/ui/slider';
 import { Button } from '@/components/ui/button';
 
 interface JobFiltersProps {
@@ -9,8 +8,6 @@ interface JobFiltersProps {
   onTypeChange: (types: string[]) => void;
   selectedState: string;
   onStateChange: (state: string) => void;
-  payRange: number[];
-  onPayRangeChange: (range: number[]) => void;
   onClearFilters: () => void;
 }
 
@@ -26,8 +23,6 @@ export default function JobFilters({
   onTypeChange,
   selectedState,
   onStateChange,
-  payRange,
-  onPayRangeChange,
   onClearFilters,
 }: JobFiltersProps) {
   const handleTypeToggle = (type: string) => {
@@ -83,21 +78,6 @@ export default function JobFilters({
             ))}
           </SelectContent>
         </Select>
-      </div>
-
-      <div>
-        <Label className="text-base mb-3 block">
-          Pay Range: ${payRange[0]}k - ${payRange[1]}k/year
-        </Label>
-        <Slider
-          min={50}
-          max={90}
-          step={5}
-          value={payRange}
-          onValueChange={onPayRangeChange}
-          className="mt-2"
-          data-testid="slider-pay-range"
-        />
       </div>
     </div>
   );

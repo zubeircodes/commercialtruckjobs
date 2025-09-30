@@ -19,7 +19,6 @@ export default function JobsPage() {
     params.get('type') ? [params.get('type')!] : []
   );
   const [selectedState, setSelectedState] = useState('All States');
-  const [payRange, setPayRange] = useState([50, 90]);
   const [currentPage, setCurrentPage] = useState(1);
   const jobsPerPage = 20;
 
@@ -33,11 +32,10 @@ export default function JobsPage() {
 
       const matchesType = selectedTypes.length === 0 || selectedTypes.includes(job.type);
       const matchesState = selectedState === 'All States' || job.state === selectedState;
-      const matchesPay = job.payMin >= payRange[0] * 1000 && job.payMax <= payRange[1] * 1000;
 
-      return matchesSearch && matchesType && matchesState && matchesPay;
+      return matchesSearch && matchesType && matchesState;
     });
-  }, [searchQuery, selectedTypes, selectedState, payRange]);
+  }, [searchQuery, selectedTypes, selectedState]);
 
   const paginatedJobs = useMemo(() => {
     const startIndex = (currentPage - 1) * jobsPerPage;
@@ -49,7 +47,6 @@ export default function JobsPage() {
   const handleClearFilters = () => {
     setSelectedTypes([]);
     setSelectedState('All States');
-    setPayRange([50, 90]);
     setSearchQuery('');
     setCurrentPage(1);
   };
@@ -58,7 +55,7 @@ export default function JobsPage() {
     <>
       <Helmet>
         <title>Browse Trucking Jobs - Commercial Truck Jobs</title>
-        <meta name="description" content="Browse hundreds of CDL trucking jobs. Filter by location, job type, and pay range to find your perfect driving position." />
+        <meta name="description" content="Browse hundreds of CDL trucking jobs. Filter by location and job type to find your perfect driving position." />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">
@@ -87,8 +84,6 @@ export default function JobsPage() {
                     onTypeChange={setSelectedTypes}
                     selectedState={selectedState}
                     onStateChange={setSelectedState}
-                    payRange={payRange}
-                    onPayRangeChange={setPayRange}
                     onClearFilters={handleClearFilters}
                   />
                 </div>
