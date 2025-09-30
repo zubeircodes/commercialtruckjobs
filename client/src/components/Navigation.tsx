@@ -10,7 +10,7 @@ export default function Navigation() {
   const navLinks = [
     { href: '/', label: 'Home' },
     { href: '/jobs', label: 'Browse Jobs' },
-    { href: '/post-job', label: 'Post a Job' },
+    { href: '/blog', label: 'Blog' },
     { href: '/about', label: 'About' },
   ];
 

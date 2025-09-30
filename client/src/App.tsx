@@ -8,6 +8,7 @@ import JobsPage from "@/pages/JobsPage";
 import JobDetailPage from "@/pages/JobDetailPage";
 import PostJobPage from "@/pages/PostJobPage";
 import AboutPage from "@/pages/AboutPage";
+import BlogPage from "@/pages/BlogPage";
 import BlogArticlePage from "@/pages/BlogArticlePage";
 import NotFound from "@/pages/not-found";
 
@@ -19,6 +20,7 @@ function Router() {
       <Route path="/jobs/:id" component={JobDetailPage} />
       <Route path="/post-job" component={PostJobPage} />
       <Route path="/about" component={AboutPage} />
+      <Route path="/blog" component={BlogPage} />
       <Route path="/blog/:slug" component={BlogArticlePage} />
       <Route component={NotFound} />
     </Switch>
